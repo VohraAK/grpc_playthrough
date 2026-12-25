@@ -1,0 +1,41 @@
+syntax = "proto3";
+package library;
+import "google/protobuf/timestamp.proto";
+option go_package = "github.com/VohraAK/grpc_playthrough/library_proto";
+
+// message definitions
+message Book {
+    int64 isbn = 1;
+    string name = 2;
+    string author = 3;
+}
+
+message Catalogue {
+    repeated Book books = 1;
+}
+
+message CatalogueRequest {
+    // empty message
+}
+
+message BookRequest {
+    int64 isbn = 1;
+}
+
+message BorrowBookResponse {
+    Book book = 1;
+    google.protobuf.Timestamp issue_date = 2;
+    google.protobuf.Timestamp due_date = 3;
+}
+
+message BookStatusResponse {
+    int64 isbn = 1;
+    bool available = 2;
+}
+
+// service definition
+service Library {
+    rpc GetCatalogue(CatalogueRequest) returns (stream Catalogue);
+    rpc BorrowBook(BookRequest) returns (BorrowBookResponse);
+    rpc GetBookStatus(BookRequest) returns (BookStatusResponse);
+}
