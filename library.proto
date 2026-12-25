@@ -35,7 +35,7 @@ message BookStatusResponse {
 
 // service definition
 service Library {
-    rpc GetCatalogue(CatalogueRequest) returns (stream Catalogue);
-    rpc BorrowBook(BookRequest) returns (BorrowBookResponse);
-    rpc GetBookStatus(BookRequest) returns (BookStatusResponse);
+    rpc GetCatalogue(CatalogueRequest) returns (stream Catalogue) {};
+    rpc BorrowBook(BookRequest) returns (BorrowBookResponse) {};
+    rpc GetBookStatus(BookRequest) returns (BookStatusResponse) {};
 }

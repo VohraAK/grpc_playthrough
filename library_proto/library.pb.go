@@ -340,12 +340,12 @@ const file_library_proto_rawDesc = "" +
 	"\bdue_date\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampR\adueDate\"F\n" +
 	"\x12BookStatusResponse\x12\x12\n" +
 	"\x04isbn\x18\x01 \x01(\x03R\x04isbn\x12\x1c\n" +
-	"\tavailable\x18\x02 \x01(\bR\tavailable2\xcf\x01\n" +
-	"\aLibrary\x12?\n" +
-	"\fGetCatalogue\x12\x19.library.CatalogueRequest\x1a\x12.library.Catalogue0\x01\x12?\n" +
+	"\tavailable\x18\x02 \x01(\bR\tavailable2\xd5\x01\n" +
+	"\aLibrary\x12A\n" +
+	"\fGetCatalogue\x12\x19.library.CatalogueRequest\x1a\x12.library.Catalogue\"\x000\x01\x12A\n" +
 	"\n" +
-	"BorrowBook\x12\x14.library.BookRequest\x1a\x1b.library.BorrowBookResponse\x12B\n" +
-	"\rGetBookStatus\x12\x14.library.BookRequest\x1a\x1b.library.BookStatusResponseB3Z1github.com/VohraAK/grpc_playthrough/library_protob\x06proto3"
+	"BorrowBook\x12\x14.library.BookRequest\x1a\x1b.library.BorrowBookResponse\"\x00\x12D\n" +
+	"\rGetBookStatus\x12\x14.library.BookRequest\x1a\x1b.library.BookStatusResponse\"\x00B3Z1github.com/VohraAK/grpc_playthrough/library_protob\x06proto3"
 
 var (
 	file_library_proto_rawDescOnce sync.Once
